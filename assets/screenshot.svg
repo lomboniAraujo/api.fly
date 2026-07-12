@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <style>
+      .bg{fill:#0f172a}
+      .card{fill:#0b1220;stroke:#0b1220;stroke-width:2}
+      .title{font:700 36px/1.2 Inter, Arial; fill:#e6eef8}
+      .muted{font:400 16px/1.2 Inter, Arial; fill:#9fb2d3}
+      .btn{fill:url(#g); rx:10}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="700" rx="12"/>
+  <g transform="translate(80,60)">
+    <text class="title">api.fly — Demo UI</text>
+    <text class="muted" y="40">CRUD · Autenticação · Responsivo · Dark Mode</text>
+
+    <g transform="translate(0,90)">
+      <rect class="card" width="1040" height="420" rx="12"/>
+      <g transform="translate(28,26)">
+        <rect width="220" height="36" rx="8" fill="#071127"/>
+        <text x="14" y="24" class="muted">Novo item</text>
+        <rect x="260" y="0" width="720" height="36" rx="8" fill="#041026"/>
+        <text x="272" y="24" class="muted">Lista de itens — clique em um para editar</text>
+
+        <g transform="translate(0,70)">
+          <rect width="940" height="300" rx="8" fill="#06142a"/>
+          <text x="14" y="28" class="muted">• Exemplo de item 1 — descrição curta</text>
+          <text x="14" y="56" class="muted">• Exemplo de item 2 — descrição curta</text>
+          <text x="14" y="84" class="muted">• Exemplo de item 3 — descrição curta</text>
+        </g>
+
+        <g transform="translate(760,18)">
+          <rect class="btn" width="200" height="40" rx="10"/>
+          <text x="34" y="26" fill="#fff" font="600 16px Inter, Arial">Salvar</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
