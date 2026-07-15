@@ -2,7 +2,7 @@
 
 > A complete CRUD REST API developed with Spring Boot to showcase backend development skills and software engineering best practices.
 
-[![Java](https://img.shields.io/badge/Java-21-blue)](https://www.oracle.com/java/)
+[![Java](https://img.shields.io/badge/Java-17-blue)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.x-brightgreen)](https://spring.io/projects/spring-boot)
 [![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
@@ -49,9 +49,9 @@ The project follows a simple, layered architecture with the following folders:
 
 ## Requirements
 
-- Java 21 JDK
+- Java 17 JDK
 - Maven 3.8+
-- MySQL 8.x or compatible database
+- Optional: MySQL 8.x or compatible database for production use
 
 ## Running the Project
 
@@ -62,21 +62,21 @@ git clone https://github.com/<your-username>/api.fly.git
 cd api.fly
 ```
 
-2. Configure your MySQL database in `src/main/resources/application.properties`:
-
-```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/apifly_db?useSSL=false&serverTimezone=UTC
-spring.datasource.username=root
-spring.datasource.password=changeme
-```
-
-3. Build and run with Maven:
+2. Start the app locally with the default development profile:
 
 ```bash
 mvn spring-boot:run
 ```
 
 The application will start on `http://localhost:8080`.
+
+3. Check the health endpoint:
+
+```bash
+curl http://localhost:8080/api/health
+```
+
+The dev profile uses an embedded H2 database, so you can run the API without additional setup. For production, configure MySQL in `src/main/resources/application.properties` or a dedicated profile.
 
 ## API Documentation
 
